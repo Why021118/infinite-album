@@ -1,0 +1,79 @@
+.pro08 {padding:6px 0 14px}
+.pro08 .second,.batch08 .second,.recipe08 button {font-size:12px; padding:0 11px; min-height:32px}
+.pro08 .second {margin:3px 4px 0 0}
+.pro08 .sel,.batch08 [aria-pressed=true] {background:var(--soft);color:var(--a);box-shadow:inset 0 0 0 1px var(--a)}
+.tools08 {border-radius:12px;background:#19191c;margin:10px 0 6px;padding:10px}
+.tools08 p,.batch08 p,.batchList small {font-size:12px;color:#bbbcc4;line-height:1.6;margin:6px 0;overflow-wrap:anywhere}
+#curve08 {display:block;width:min(95%,225px);margin:10px auto 0;touch-action:none;cursor:crosshair;background:#232326;border-radius:8px}
+.pro08 .sl {margin:12px 0 21px}
+.pro08 input {background:#57575d;width:100%}
+.bands08 {display:grid;grid-template-columns:repeat(8,1fr);gap:2px}
+.bands08 button {padding:0;background:radial-gradient(circle,var(--band) 44%,transparent 48%);height:30px}
+.bands08 [aria-pressed=true] {background:radial-gradient(circle,var(--band) 39%,transparent 42% 48%,white 50% 57%,transparent 60%)}
+.recipe08 {border-top:1px solid var(--line);padding:10px 0;gap:7px}
+#recipeError {color:var(--a)}
+#recipeName {margin-right:8px}
+.batchEntry {white-space:nowrap}
+.inspector .batchEntry {width:100%;margin-top:12px}
+dialog:has(.batch08) {width:min(94vw,930px);max-width:96vw;max-height:92dvh}
+.batch08 .row {gap:10px}
+.batch08 .fill,#recipeName {min-width:0}
+.batchGrid,.batchList {overflow:auto;height:clamp(190px,54dvh,580px);margin-top:16px}
+.batchGrid {display:grid;grid-template-columns:repeat(auto-fill,minmax(143px,1fr));align-content:start;gap:9px}
+.batchGrid button {display:block;height:auto;padding:5px;background:#1a1a1d;position:relative;min-width:0}
+.batchGrid button:after {content:"";width:20px;height:20px;border-radius:50%;background:#16161688;box-shadow:0 0 0 1px #fffc;position:absolute;top:13px;right:13px}
+.batchGrid [aria-pressed=true]:after {content:"✓";background:var(--a);color:#231409;box-shadow:none;line-height:20px}
+.batchGrid img {display:block;width:100%;aspect-ratio:1.45;object-fit:cover;border-radius:6px}
+.batchGrid span,.batchList small {display:block;font-size:12px;margin:6px 0 2px}
+.batchFoot {border-top:1px solid #414146;padding-top:14px;margin-top:14px;font-size:13px}
+.batchFoot span {overflow-wrap:anywhere}
+.batchBody {display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:22px}
+.batchView {min-width:0;text-align:center}
+.batchCanvas {position:relative;display:grid;place-items:center;background:#141416;height:clamp(250px,48dvh,500px);border-radius:10px;overflow:hidden}
+.batchCanvas canvas {position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.batchCanvas button {position:absolute;bottom:10px;right:10px;background:#18181ddd}
+.batchNav {margin:12px 0 6px;font-size:13px}
+.batchConfig label {font-size:13px;display:block;margin:10px 0 2px}
+.batchConfig label:first-child {margin-top:0}
+.batchConfig .row label {margin:6px 0}
+.batchConfig :is(input,select),.batch08 progress {width:100%;accent-color:var(--a);margin-top:4px}
+.batchConfig [hidden] {display:none}
+.batchConfig {min-width:0}
+.batchList img {width:60px;height:46px;object-fit:cover;border-radius:5px}
+.batchList .row {padding:9px 0;font-size:13px;border-bottom:1px solid var(--line)}
+.batchList span,.batchSummary {color:var(--a)}
+@media(max-width:899px),(max-height:540px){
+ .homeHeader {grid-template-columns:1fr auto auto;gap:6px}
+ .homeHeader button {padding:0 9px;font-size:13px}
+ .homeHeader h1 {font-size:18px}
+ .homeHeader .batchEntry svg {display:none}
+ dialog:has(.batch08) {padding:14px}
+ .batchGrid {grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ .batch08 .row {gap:6px}
+ .batch08 .second {padding:0 8px}
+ .batchTools input {padding:7px}
+ .batchFoot .main {padding:0 10px}
+}
+@media(max-width:650px){
+ .batchBody {display:block;overflow:auto;max-height:62dvh}
+ .batchCanvas {height:30dvh}
+ .batchConfig {padding:0 2px}
+ .batchFoot {margin-top:8px;padding-top:9px}
+}
+@media(max-width:365px){
+ .homeHeader .main svg {display:none}
+ .homeHeader h1 {font-size:16px}
+ .batchFoot {flex-wrap:wrap}
+}
+.batchEntry,.batchFoot .main {min-height:36px}
+@media (max-width:899px),(max-height:540px) {
+ .batchEntry,.batch08 .second,.batchFoot .main,.pro08 .second {min-height:38px}
+ .bands08 button {height:36px}
+ .batchList {height:min(49dvh,460px)}
+ .batchList .row>span {max-width:32%}
+ .batchConfig select {font-size:16px}
+}
+@media (max-height:540px) {
+ .batchBody {max-height:53dvh;overflow:auto}
+ .batchGrid,.batchList {height:38dvh}
+}

@@ -1,0 +1,45 @@
+{
+  "count": 350,
+  "before": {
+    "active": 271,
+    "overOnePercent": [
+      16,
+      2,
+      75
+    ],
+    "avgPercentage": [
+      0.149,
+      0.0458,
+      1.5277
+    ],
+    "darkCount": 100,
+    "medianDarkLift": 12.391,
+    "meanAbsoluteLumaChange": 7.144
+  },
+  "after": {
+    "active": 319,
+    "overOnePercent": [
+      0,
+      0,
+      0
+    ],
+    "avgPercentage": [
+      0.0047,
+      0.0084,
+      0.0002
+    ],
+    "darkCount": 100,
+    "medianDarkLift": 9.986,
+    "meanAbsoluteLumaChange": 4.46
+  },
+  "modules": {
+    "ev": 184,
+    "shadow": 164,
+    "sat": 86,
+    "local": 33,
+    "high": 113,
+    "denoise": 68,
+    "contrast": 38,
+    "sharp": 15
+  }
+}

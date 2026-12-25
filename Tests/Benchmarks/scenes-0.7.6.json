@@ -1,0 +1,205 @@
+{
+  "all": {
+    "count": 120,
+    "active": 101,
+    "regions": {
+      "skyDepth": 29,
+      "clarity": 54,
+      "leafLight": 28,
+      "faceLight": 1,
+      "backLight": 1
+    },
+    "changedLabels": 0,
+    "overOnePercent": [
+      0,
+      0,
+      0
+    ],
+    "appearance": {
+      "pairs": 101,
+      "mean": 0.218,
+      "up": 24,
+      "same": 56,
+      "down": 21
+    },
+    "technical": {
+      "pairs": 101,
+      "mean": 1.366,
+      "up": 65,
+      "same": 35,
+      "down": 1
+    }
+  },
+  "groups": {
+    "街景": {
+      "count": 20,
+      "active": 19,
+      "regions": {
+        "skyDepth": 12,
+        "clarity": 13,
+        "leafLight": 6
+      },
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 19,
+        "mean": -0.053,
+        "up": 3,
+        "same": 12,
+        "down": 4
+      },
+      "technical": {
+        "pairs": 19,
+        "mean": 0.579,
+        "up": 9,
+        "same": 9,
+        "down": 1
+      }
+    },
+    "动物": {
+      "count": 20,
+      "active": 19,
+      "regions": {
+        "leafLight": 11,
+        "clarity": 13,
+        "skyDepth": 6
+      },
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 19,
+        "mean": 0,
+        "up": 8,
+        "same": 5,
+        "down": 6
+      },
+      "technical": {
+        "pairs": 19,
+        "mean": 2.053,
+        "up": 16,
+        "same": 3,
+        "down": 0
+      }
+    },
+    "人像": {
+      "count": 20,
+      "active": 19,
+      "regions": {
+        "faceLight": 1
+      },
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 19,
+        "mean": 1.368,
+        "up": 5,
+        "same": 11,
+        "down": 3
+      },
+      "technical": {
+        "pairs": 19,
+        "mean": 1.263,
+        "up": 9,
+        "same": 10,
+        "down": 0
+      }
+    },
+    "风光": {
+      "count": 20,
+      "active": 19,
+      "regions": {
+        "skyDepth": 11,
+        "clarity": 14,
+        "leafLight": 4
+      },
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 19,
+        "mean": -0.053,
+        "up": 4,
+        "same": 11,
+        "down": 4
+      },
+      "technical": {
+        "pairs": 19,
+        "mean": 1.474,
+        "up": 15,
+        "same": 4,
+        "down": 0
+      }
+    },
+    "美食": {
+      "count": 20,
+      "active": 18,
+      "regions": {
+        "clarity": 14,
+        "leafLight": 6,
+        "backLight": 1
+      },
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 18,
+        "mean": -0.167,
+        "up": 3,
+        "same": 11,
+        "down": 4
+      },
+      "technical": {
+        "pairs": 18,
+        "mean": 1.778,
+        "up": 14,
+        "same": 4,
+        "down": 0
+      }
+    },
+    "夜景": {
+      "count": 20,
+      "active": 7,
+      "regions": {
+        "leafLight": 1
+      },
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 7,
+        "mean": 0.143,
+        "up": 1,
+        "same": 6,
+        "down": 0
+      },
+      "technical": {
+        "pairs": 7,
+        "mean": 0.571,
+        "up": 2,
+        "same": 5,
+        "down": 0
+      }
+    }
+  }
+}

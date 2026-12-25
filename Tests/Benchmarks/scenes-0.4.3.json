@@ -1,0 +1,172 @@
+{
+  "all": {
+    "count": 120,
+    "active": 80,
+    "changedLabels": 0,
+    "overOnePercent": [
+      0,
+      0,
+      0
+    ],
+    "appearance": {
+      "pairs": 80,
+      "mean": 0.225,
+      "up": 15,
+      "same": 49,
+      "down": 16
+    },
+    "technical": {
+      "pairs": 80,
+      "mean": 1.425,
+      "up": 50,
+      "same": 30,
+      "down": 0
+    }
+  },
+  "groups": {
+    "街景": {
+      "count": 20,
+      "active": 15,
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 15,
+        "mean": 0,
+        "up": 1,
+        "same": 13,
+        "down": 1
+      },
+      "technical": {
+        "pairs": 15,
+        "mean": 0.733,
+        "up": 8,
+        "same": 7,
+        "down": 0
+      }
+    },
+    "动物": {
+      "count": 20,
+      "active": 11,
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 11,
+        "mean": -0.182,
+        "up": 4,
+        "same": 3,
+        "down": 4
+      },
+      "technical": {
+        "pairs": 11,
+        "mean": 2.636,
+        "up": 8,
+        "same": 3,
+        "down": 0
+      }
+    },
+    "人像": {
+      "count": 20,
+      "active": 18,
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 18,
+        "mean": 1.444,
+        "up": 5,
+        "same": 10,
+        "down": 3
+      },
+      "technical": {
+        "pairs": 18,
+        "mean": 1.333,
+        "up": 9,
+        "same": 9,
+        "down": 0
+      }
+    },
+    "风光": {
+      "count": 20,
+      "active": 14,
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 14,
+        "mean": -0.286,
+        "up": 1,
+        "same": 9,
+        "down": 4
+      },
+      "technical": {
+        "pairs": 14,
+        "mean": 1.5,
+        "up": 12,
+        "same": 2,
+        "down": 0
+      }
+    },
+    "美食": {
+      "count": 20,
+      "active": 15,
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 15,
+        "mean": -0.2,
+        "up": 3,
+        "same": 8,
+        "down": 4
+      },
+      "technical": {
+        "pairs": 15,
+        "mean": 1.667,
+        "up": 11,
+        "same": 4,
+        "down": 0
+      }
+    },
+    "夜景": {
+      "count": 20,
+      "active": 7,
+      "changedLabels": 0,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 7,
+        "mean": 0.143,
+        "up": 1,
+        "same": 6,
+        "down": 0
+      },
+      "technical": {
+        "pairs": 7,
+        "mean": 0.571,
+        "up": 2,
+        "same": 5,
+        "down": 0
+      }
+    }
+  }
+}

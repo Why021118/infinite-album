@@ -1,0 +1,64 @@
+{
+  "all": {
+    "count": 120,
+    "active": 104,
+    "regions": {
+      "skyDepth": 44,
+      "clarity": 72,
+      "leafLight": 31,
+      "backLight": 14
+    },
+    "changedLabels": null,
+    "overOnePercent": [
+      0,
+      0,
+      0
+    ],
+    "appearance": {
+      "pairs": 104,
+      "mean": -0.183,
+      "up": 11,
+      "same": 66,
+      "down": 27
+    },
+    "technical": {
+      "pairs": 104,
+      "mean": 1.212,
+      "up": 61,
+      "same": 42,
+      "down": 1
+    }
+  },
+  "groups": {
+    "independent": {
+      "count": 120,
+      "active": 104,
+      "regions": {
+        "skyDepth": 44,
+        "clarity": 72,
+        "leafLight": 31,
+        "backLight": 14
+      },
+      "changedLabels": null,
+      "overOnePercent": [
+        0,
+        0,
+        0
+      ],
+      "appearance": {
+        "pairs": 104,
+        "mean": -0.183,
+        "up": 11,
+        "same": 66,
+        "down": 27
+      },
+      "technical": {
+        "pairs": 104,
+        "mean": 1.212,
+        "up": 61,
+        "same": 42,
+        "down": 1
+      }
+    }
+  }
+}

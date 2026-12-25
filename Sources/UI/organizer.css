@@ -1,0 +1,46 @@
+.manage09 {background:#29292e;color:#e5e5e9;font-size:13px;gap:6px}
+.galleryHead .manage09 span {margin-left:-6px;color:inherit}
+.remove09 {position:absolute;top:9px;left:9px;width:34px;height:34px;display:grid;place-items:center;background:#13131599;border-radius:50%;padding:0;backdrop-filter:blur(9px)}
+.list .remove09 {left:auto;right:50px;top:24px}
+.list .info {margin-right:100px}
+.remove09:hover:not(:disabled),.danger09,.danger09:not(:disabled):hover {color:#ffb5ac;background:#572d2c}
+@media(hover:hover){.card:not(:hover):not(:focus-within) .remove09 {opacity:0}}
+dialog:has(.manager09){width:min(92vw,720px);max-height:92dvh}
+.manager09 .row,.confirm09 .row,#number09 .row {gap:9px}
+.manager09 button,.confirm09 button,.setting09 button {font-size:13px;min-height:37px}
+.manager09 .fill {min-width:0}
+.tabs09 {border-bottom:1px solid #47474d;padding-bottom:10px}
+.tabs09 button {flex:1}
+.selected09,.selected09:not(:disabled):hover {color:var(--a);background:var(--soft)}
+.manager09 p,.confirm09 p {font-size:13px;color:#c2c2c8;overflow-wrap:anywhere}
+.files09 {height:clamp(160px,42dvh,495px);overflow:auto;margin:14px 0;display:grid;align-content:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.file09 {white-space:normal;background:#1d1d20;min-width:0;text-align:left;padding:8px;gap:10px}
+.file09 img,.confirm09 img {width:56px;height:56px;object-fit:cover;border-radius:6px}
+.file09 small {display:block;color:var(--dim);margin-top:4px}
+.file09 b {width:19px;height:19px;border:1px solid #626268;color:transparent;border-radius:50%;display:grid;place-items:center}
+.file09[aria-pressed=true] {background:var(--soft);box-shadow:inset 0 0 0 1px var(--a)}
+.file09[aria-pressed=true] b {background:var(--a);color:#18181c;border-color:transparent}
+.blank09 {grid-column:1/-1;text-align:center;margin:45px auto;color:#a1a1a9}
+.status09 {padding-top:12px;border-top:1px solid #47474d;color:var(--dim);font-size:13px}
+.confirm09 .row:last-child,#number09 .row {justify-content:flex-end}
+.setting09 {display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+#transfer09 {width:100%;height:145px;padding:12px;border:1px solid #48484d;background:#18181b;color:#ddd;border-radius:8px}
+.sl output[role=button] {cursor:pointer;background:#ffffff0d;border-radius:5px;padding:1px 7px}
+.sl output[role=button]:hover,.sl output:focus-visible {color:var(--a)}
+#number09 input {width:100%;margin:12px 0}
+.stage[aria-busy=true]::after {content:'读取原片…';position:absolute;background:var(--panel);padding:10px 16px;border-radius:12px;color:var(--dim);pointer-events:none}
+@media(max-width:899px),(max-height:540px) {
+ .manage09 {font-size:12px;padding:7px}
+ .galleryHead {gap:5px}
+ .galleryHead h2 {font-size:14px}
+ .galleryHead .sort {font-size:12px;padding:4px}
+ .manager09 .row {gap:6px}
+ .manager09 button,.confirm09 button {padding:7px;font-size:12px}
+ .work header .icon {padding:4px;width:29px}
+ .manager09 input {width:55px;padding:8px}
+ .manager09 p {margin:7px 0}
+ .files09 {height:40dvh;margin:9px 0}
+ .list .info {margin-right:83px}
+}
+@media(max-width:570px){.files09{grid-template-columns:1fr}.status09 {flex-wrap:wrap}}
+@media(max-width:370px){.galleryHead .sort svg,.manage09 svg{display:none}.manage09{padding:7px 5px}.galleryHead .modes button {padding:4px}.work header h2{font-size:13px}}

@@ -1,0 +1,31 @@
+{
+  "large": {
+    "unchanged": true,
+    "counts": {
+      "photos": 14,
+      "reports": 1,
+      "preferences": 1,
+      "exports": 0,
+      "subjectMaps": 0,
+      "trash": 0,
+      "checkpoint": 0,
+      "discarded": 0,
+      "originals": 1
+    }
+  },
+  "organizer": {
+    "unchanged": true,
+    "counts": {
+      "photos": 15,
+      "reports": 1,
+      "preferences": 2,
+      "exports": 0,
+      "subjectMaps": 0,
+      "trash": 1,
+      "checkpoint": 15,
+      "discarded": 0,
+      "originals": 2
+    },
+    "restore": true
+  }
+}

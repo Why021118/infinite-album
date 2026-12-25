@@ -1,0 +1,25 @@
+await ready
+const expect = (condition, key) => {
+  if (!condition) throw Error(key)
+}
+expect(pics.length === 15, 'catalog count')
+expect(p.fav && p.opts.style === 2 && p.opts.contrast === 27, 'saved adjustments')
+expect(p.opts.smart?.version === 1 && p.opts.smartMix === 75, 'smart recipe persisted')
+expect(p.scene === '人像' && p.box[0] === 0.1, 'intent')
+expect(records.length === 2, 'exports')
+expect(p.meta.width === 720 && p.meta.height === 480, 'metadata')
+go(1)
+for (let i = 0; i < 200 && !(p.report && base); i++) await new Promise((ok) => setTimeout(ok, 35))
+expect(p.report.subject === '手选主体', 'manual ROI reload')
+expect(p.verdict === 'clear' && facts(p).vals[0][0] === '已确认清晰', 'saved review')
+expect(!dirty, 'no storage errors')
+go(2)
+for (let i = 0; i < 200 && !base; i++) await new Promise((ok) => setTimeout(ok, 35))
+action('undo')
+expect(p.opts.style === 0, 'undo after reopen')
+go(6)
+expect($$('.card').length === 2, 'history')
+go(5)
+expect($$('.card').length === 1, 'favorites')
+await Promise.all([...pendingWrites])
+return 'Catalog, adjustments, undo, subject, favorites and export history survived restart.'

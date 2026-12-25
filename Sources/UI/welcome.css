@@ -1,0 +1,65 @@
+.welcome10 .row:first-of-type {font-weight:600;letter-spacing:.45px;color:#fff9f1}
+.welcome10 .row:first-of-type svg,.guideSettings svg:first-child {width:24px;height:24px}
+.welcome10 small,.guideSettings small {font-weight:500;color:var(--a);margin-left:3px}
+.welcome10 img {object-position:center 42%}
+.welcome10 p {line-height:1.65;color:#f2eee9;font-size:14px}
+.welcomeActions button+button {color:white;background:#18181977;border:1px solid #fff3}
+.guideSettings {background:#302d2b;width:100%;padding:12px;margin-bottom:14px;color:var(--a);font-size:13px}
+.guideSettings span {flex:1;text-align:left;color:#fff;font-size:15px}
+dialog:has(.tour10) {width:min(94vw,950px);max-height:92dvh;max-width:96vw;padding:24px;background:#222225}
+.loading10 {display:grid;place-content:center;min-height:240px;text-align:center;gap:15px}
+.tourSteps,.tourLooks {display:flex;background:#18181b;border-radius:10px;gap:4px;padding:4px}
+.tourSteps button,.tourLooks button {flex:1;font-size:13px;color:#bdbdc6;min-height:34px;letter-spacing:.25px}
+.tour10 .picked10,.tour10 .picked10:hover {background:var(--soft);color:var(--a)}
+.tourBody {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(290px,1fr);gap:28px;align-items:center;margin:20px 0}
+.tourPicture {min-width:0}
+.tourPhoto {display:block;width:100%;padding:0;position:relative;overflow:hidden;border-radius:12px;opacity:1!important}
+.tourPhoto canvas {display:block;width:100%;max-height:47vh;object-fit:contain}
+.tourPhoto span {position:absolute;bottom:12px;left:12px;background:#16161ac9;padding:5px 10px;border-radius:7px;color:white;font-size:12px}
+.tourPicture .split {margin-top:9px;font-size:12px;color:#bebfc7}
+.tourCopy h2 {font-size:21px;font-weight:600;letter-spacing:.3px}
+.tourCopy p,.tourFacts {font-size:13px;line-height:1.7;color:#d3d3db;margin-top:10px}
+.tourScore strong {font-size:36px;color:var(--a);font-weight:550}
+.tourScore span,.tourCopy .tourNote {font-size:12px;color:#acadb5}
+.tourAxes {display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:18px 0}
+.tourAxes div {display:grid;grid-template-columns:1fr auto;gap:5px;font-size:12px;color:#cdcdd5}
+.tourAxes b {color:white;font-variant-numeric:tabular-nums}
+.tourAxes i {grid-column:1/-1;height:4px;background:linear-gradient(90deg,var(--a) var(--score),#404047 var(--score));border-radius:3px}
+.tourLooks {margin:16px 0}
+.tourLooks button {padding:7px 4px;font-size:12px}
+.tourCopy input {margin:14px 0;width:100%;accent-color:var(--a)}
+.tourFacts {display:grid;grid-template-columns:22px 1fr;gap:14px 8px;margin:20px 0}
+.tourFacts svg {margin-top:2px;color:var(--a)}
+.tourFoot {border-top:1px solid #3b3b41;padding-top:14px;gap:9px}
+.tourFoot button {min-height:39px;padding:7px 14px}
+@media(max-width:899px),(max-height:540px){
+ .bottom button.guideSidebar {display:none}
+ .welcome10 p {font-size:12px;max-width:100%}
+ .welcome10 h2 {font-size:21px}
+ .welcome10 .row:first-of-type svg {width:19px;height:19px}
+ .welcomeActions button {font-size:12px;margin-top:14px;padding:8px 10px;gap:8px}
+ dialog:has(.tour10) {padding:14px}
+ .tourSteps button {font-size:12px;padding:6px 3px}
+ .tourBody {gap:14px;margin:12px 0}
+ .tourCopy h2 {font-size:18px}
+ .tourFoot button {padding:6px 9px;font-size:13px}
+}
+@media(max-width:700px) {
+ .tourBody {display:block;max-height:60dvh;overflow-y:auto}
+ .tourPhoto canvas {height:min(25dvh,57vw);object-fit:cover}
+ .tourCopy {margin-top:12px}
+ .tourAxes {gap:8px 14px;margin:11px 0}
+ .tourScore strong {font-size:28px}
+ .tourCopy p {margin-top:4px}
+ .tourFoot {padding-top:9px;gap:6px}
+ .tourPicture .split {display:none}
+}
+@media(max-height:540px) {
+ .tourBody {max-height:42dvh;overflow:auto}
+ .tourFoot {padding-top:6px}
+}
+@media(max-width:355px) {
+ .tourLooks button {font-size:11px}
+ .tourFoot button {padding:6px;font-size:12px}
+ .tourSteps button {font-size:11px}
+}

@@ -1,0 +1,7 @@
+{
+  "name":"photo-local",
+  "productName":"无限相册",
+  "version":"1.0.1",
+  "private":true,
+  "main":"main.cjs"
+}

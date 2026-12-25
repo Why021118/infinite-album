@@ -1,0 +1,457 @@
+{
+  "styles": true,
+  "count": 30,
+  "dimensions": [
+    4000,
+    3000
+  ],
+  "summary": {
+    "assess": {
+      "median": 178.5,
+      "max": 1146,
+      "p95": 642
+    },
+    "settleMs": {
+      "median": 439.5,
+      "max": 1028,
+      "p95": 989
+    },
+    "warmMs": {
+      "median": 337.0,
+      "max": 512,
+      "p95": 479
+    },
+    "output": {
+      "median": 2192.5,
+      "max": 5593,
+      "p95": 5392
+    },
+    "preview": {
+      "median": 68.0,
+      "max": 291,
+      "p95": 275
+    }
+  },
+  "runs": [
+    {
+      "style": 1,
+      "assess": 1146,
+      "preview": [
+        91,
+        53,
+        29,
+        21,
+        20
+      ],
+      "settleMs": 145,
+      "warmMs": 331,
+      "output": 1126
+    },
+    {
+      "style": 2,
+      "assess": 69,
+      "preview": [
+        50,
+        13,
+        13,
+        13,
+        13
+      ],
+      "settleMs": 118,
+      "warmMs": 52,
+      "output": 791
+    },
+    {
+      "style": 3,
+      "assess": 62,
+      "preview": [
+        122,
+        98,
+        98,
+        98,
+        98
+      ],
+      "settleMs": 415,
+      "warmMs": 349,
+      "output": 1500
+    },
+    {
+      "style": 4,
+      "assess": 64,
+      "preview": [
+        44,
+        22,
+        22,
+        22,
+        23
+      ],
+      "settleMs": 146,
+      "warmMs": 82,
+      "output": 758
+    },
+    {
+      "style": 5,
+      "assess": 62,
+      "preview": [
+        37,
+        16,
+        15,
+        15,
+        15
+      ],
+      "settleMs": 125,
+      "warmMs": 60,
+      "output": 709
+    },
+    {
+      "style": 6,
+      "assess": 69,
+      "preview": [
+        46,
+        11,
+        12,
+        11,
+        12
+      ],
+      "settleMs": 112,
+      "warmMs": 46,
+      "output": 658
+    },
+    {
+      "style": 7,
+      "assess": 63,
+      "preview": [
+        45,
+        13,
+        12,
+        12,
+        12
+      ],
+      "settleMs": 115,
+      "warmMs": 48,
+      "output": 686
+    },
+    {
+      "style": 8,
+      "assess": 61,
+      "preview": [
+        37,
+        14,
+        14,
+        13,
+        14
+      ],
+      "settleMs": 121,
+      "warmMs": 56,
+      "output": 796
+    },
+    {
+      "style": 9,
+      "assess": 68,
+      "preview": [
+        35,
+        11,
+        12,
+        11,
+        12
+      ],
+      "settleMs": 112,
+      "warmMs": 45,
+      "output": 676
+    },
+    {
+      "style": 10,
+      "assess": 70,
+      "preview": [
+        38,
+        16,
+        15,
+        15,
+        15
+      ],
+      "settleMs": 128,
+      "warmMs": 60,
+      "output": 776
+    },
+    {
+      "style": 11,
+      "assess": 68,
+      "preview": [
+        153,
+        129,
+        128,
+        129,
+        128
+      ],
+      "settleMs": 523,
+      "warmMs": 458,
+      "output": 2485
+    },
+    {
+      "style": 12,
+      "assess": 76,
+      "preview": [
+        47,
+        13,
+        12,
+        12,
+        12
+      ],
+      "settleMs": 116,
+      "warmMs": 49,
+      "output": 686
+    },
+    {
+      "style": 13,
+      "assess": 68,
+      "preview": [
+        136,
+        133,
+        134,
+        133,
+        133
+      ],
+      "settleMs": 464,
+      "warmMs": 397,
+      "output": 2204
+    },
+    {
+      "style": 14,
+      "assess": 68,
+      "preview": [
+        39,
+        37,
+        37,
+        37,
+        38
+      ],
+      "settleMs": 127,
+      "warmMs": 62,
+      "output": 757
+    },
+    {
+      "style": 15,
+      "assess": 71,
+      "preview": [
+        38,
+        36,
+        36,
+        36,
+        36
+      ],
+      "settleMs": 124,
+      "warmMs": 57,
+      "output": 705
+    },
+    {
+      "style": 16,
+      "assess": 76,
+      "preview": [
+        49,
+        16,
+        16,
+        16,
+        16
+      ],
+      "settleMs": 127,
+      "warmMs": 62,
+      "output": 779
+    },
+    {
+      "style": 17,
+      "assess": 642,
+      "preview": [
+        73,
+        18,
+        17,
+        16,
+        16
+      ],
+      "settleMs": 128,
+      "warmMs": 63,
+      "output": 4697
+    },
+    {
+      "style": 18,
+      "assess": 309,
+      "preview": [
+        268,
+        66,
+        80,
+        82,
+        70
+      ],
+      "settleMs": 919,
+      "warmMs": 374,
+      "output": 4602
+    },
+    {
+      "style": 19,
+      "assess": 381,
+      "preview": [
+        273,
+        116,
+        109,
+        106,
+        111
+      ],
+      "settleMs": 967,
+      "warmMs": 479,
+      "output": 2181
+    },
+    {
+      "style": 20,
+      "assess": 452,
+      "preview": [
+        181,
+        81,
+        63,
+        73,
+        86
+      ],
+      "settleMs": 816,
+      "warmMs": 365,
+      "output": 4269
+    },
+    {
+      "style": 21,
+      "assess": 441,
+      "preview": [
+        280,
+        64,
+        90,
+        64,
+        73
+      ],
+      "settleMs": 974,
+      "warmMs": 368,
+      "output": 5392
+    },
+    {
+      "style": 22,
+      "assess": 331,
+      "preview": [
+        263,
+        243,
+        211,
+        268,
+        261
+      ],
+      "settleMs": 1028,
+      "warmMs": 343,
+      "output": 3528
+    },
+    {
+      "style": 23,
+      "assess": 281,
+      "preview": [
+        146,
+        137,
+        174,
+        244,
+        214
+      ],
+      "settleMs": 509,
+      "warmMs": 312,
+      "output": 4752
+    },
+    {
+      "style": 24,
+      "assess": 337,
+      "preview": [
+        247,
+        79,
+        82,
+        76,
+        65
+      ],
+      "settleMs": 910,
+      "warmMs": 386,
+      "output": 4882
+    },
+    {
+      "style": 25,
+      "assess": 325,
+      "preview": [
+        242,
+        66,
+        77,
+        82,
+        58
+      ],
+      "settleMs": 850,
+      "warmMs": 414,
+      "output": 4805
+    },
+    {
+      "style": 1,
+      "assess": 318,
+      "preview": [
+        172,
+        183,
+        202,
+        227,
+        239
+      ],
+      "settleMs": 912,
+      "warmMs": 389,
+      "output": 3964
+    },
+    {
+      "style": 2,
+      "assess": 393,
+      "preview": [
+        275,
+        100,
+        99,
+        106,
+        96
+      ],
+      "settleMs": 989,
+      "warmMs": 512,
+      "output": 5593
+    },
+    {
+      "style": 3,
+      "assess": 358,
+      "preview": [
+        283,
+        102,
+        79,
+        96,
+        93
+      ],
+      "settleMs": 980,
+      "warmMs": 473,
+      "output": 5026
+    },
+    {
+      "style": 4,
+      "assess": 306,
+      "preview": [
+        282,
+        260,
+        267,
+        274,
+        266
+      ],
+      "settleMs": 977,
+      "warmMs": 383,
+      "output": 5012
+    },
+    {
+      "style": 5,
+      "assess": 281,
+      "preview": [
+        279,
+        291,
+        281,
+        273,
+        284
+      ],
+      "settleMs": 887,
+      "warmMs": 430,
+      "output": 4687
+    }
+  ]
+}

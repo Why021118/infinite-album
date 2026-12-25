@@ -1,0 +1,302 @@
+[
+  {
+    "steps": 100,
+    "ms": 307,
+    "usedJSBytes": 12021380,
+    "backingBytes": 35435055
+  },
+  {
+    "steps": 200,
+    "ms": 313,
+    "usedJSBytes": 12046108,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 300,
+    "ms": 335,
+    "usedJSBytes": 12091444,
+    "backingBytes": 29893934
+  },
+  {
+    "steps": 400,
+    "ms": 315,
+    "usedJSBytes": 12107620,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 500,
+    "ms": 310,
+    "usedJSBytes": 12139824,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 600,
+    "ms": 314,
+    "usedJSBytes": 12137288,
+    "backingBytes": 29441326
+  },
+  {
+    "steps": 700,
+    "ms": 315,
+    "usedJSBytes": 12150468,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 800,
+    "ms": 394,
+    "usedJSBytes": 12234660,
+    "backingBytes": 33841454
+  },
+  {
+    "steps": 900,
+    "ms": 349,
+    "usedJSBytes": 12247848,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 1000,
+    "ms": 326,
+    "usedJSBytes": 12250292,
+    "backingBytes": 33766190
+  },
+  {
+    "steps": 1100,
+    "ms": 316,
+    "usedJSBytes": 12264444,
+    "backingBytes": 29432110
+  },
+  {
+    "steps": 1200,
+    "ms": 321,
+    "usedJSBytes": 12257820,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 1300,
+    "ms": 344,
+    "usedJSBytes": 12258176,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 1400,
+    "ms": 319,
+    "usedJSBytes": 12306644,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 1500,
+    "ms": 301,
+    "usedJSBytes": 12306948,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 1600,
+    "ms": 323,
+    "usedJSBytes": 12306948,
+    "backingBytes": 29893934
+  },
+  {
+    "steps": 1700,
+    "ms": 304,
+    "usedJSBytes": 12306948,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 1800,
+    "ms": 301,
+    "usedJSBytes": 12306948,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 1900,
+    "ms": 306,
+    "usedJSBytes": 12306948,
+    "backingBytes": 29441326
+  },
+  {
+    "steps": 2000,
+    "ms": 301,
+    "usedJSBytes": 12306948,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 2100,
+    "ms": 372,
+    "usedJSBytes": 12306948,
+    "backingBytes": 33841454
+  },
+  {
+    "steps": 2200,
+    "ms": 332,
+    "usedJSBytes": 12308452,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 2300,
+    "ms": 307,
+    "usedJSBytes": 12308480,
+    "backingBytes": 33766190
+  },
+  {
+    "steps": 2400,
+    "ms": 304,
+    "usedJSBytes": 12309412,
+    "backingBytes": 29432110
+  },
+  {
+    "steps": 2500,
+    "ms": 312,
+    "usedJSBytes": 12309412,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 2600,
+    "ms": 329,
+    "usedJSBytes": 12309412,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 2700,
+    "ms": 319,
+    "usedJSBytes": 12309412,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 2800,
+    "ms": 301,
+    "usedJSBytes": 12309412,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 2900,
+    "ms": 324,
+    "usedJSBytes": 12309440,
+    "backingBytes": 29893934
+  },
+  {
+    "steps": 3000,
+    "ms": 303,
+    "usedJSBytes": 12309440,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 3100,
+    "ms": 301,
+    "usedJSBytes": 12309440,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 3200,
+    "ms": 307,
+    "usedJSBytes": 12309440,
+    "backingBytes": 29441326
+  },
+  {
+    "steps": 3300,
+    "ms": 302,
+    "usedJSBytes": 12309440,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 3400,
+    "ms": 372,
+    "usedJSBytes": 12309440,
+    "backingBytes": 33841454
+  },
+  {
+    "steps": 3500,
+    "ms": 330,
+    "usedJSBytes": 12309440,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 3600,
+    "ms": 306,
+    "usedJSBytes": 12309440,
+    "backingBytes": 33766190
+  },
+  {
+    "steps": 3700,
+    "ms": 305,
+    "usedJSBytes": 12316276,
+    "backingBytes": 29432110
+  },
+  {
+    "steps": 3800,
+    "ms": 312,
+    "usedJSBytes": 12316276,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 3900,
+    "ms": 328,
+    "usedJSBytes": 12316276,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 4000,
+    "ms": 321,
+    "usedJSBytes": 12316868,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 4100,
+    "ms": 300,
+    "usedJSBytes": 12316952,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 4200,
+    "ms": 322,
+    "usedJSBytes": 12316952,
+    "backingBytes": 29893934
+  },
+  {
+    "steps": 4300,
+    "ms": 304,
+    "usedJSBytes": 12318752,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 4400,
+    "ms": 302,
+    "usedJSBytes": 12318752,
+    "backingBytes": 29455662
+  },
+  {
+    "steps": 4500,
+    "ms": 307,
+    "usedJSBytes": 12318752,
+    "backingBytes": 29441326
+  },
+  {
+    "steps": 4600,
+    "ms": 301,
+    "usedJSBytes": 12318752,
+    "backingBytes": 29464878
+  },
+  {
+    "steps": 4700,
+    "ms": 374,
+    "usedJSBytes": 12319584,
+    "backingBytes": 33841454
+  },
+  {
+    "steps": 4800,
+    "ms": 332,
+    "usedJSBytes": 12319584,
+    "backingBytes": 34922798
+  },
+  {
+    "steps": 4900,
+    "ms": 307,
+    "usedJSBytes": 12319584,
+    "backingBytes": 33766190
+  },
+  {
+    "steps": 5000,
+    "ms": 305,
+    "usedJSBytes": 12319584,
+    "backingBytes": 29432110
+  }
+]

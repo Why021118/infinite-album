@@ -1,0 +1,89 @@
+{
+  "reviewer": "AI visual QA only, no human votes",
+  "rows": [
+    {
+      "scene": "街景",
+      "name": "farm1_263_20130591416_3c37b5855c_b.jpg",
+      "optimized": "left",
+      "selected": "tie",
+      "result": "tie"
+    },
+    {
+      "scene": "街景",
+      "name": "farm1_295_20198231111_955c04e514_b.jpg",
+      "optimized": "left",
+      "selected": "left",
+      "result": "optimized"
+    },
+    {
+      "scene": "动物",
+      "name": "farm1_312_19581106334_b64a74c517_b.jpg",
+      "optimized": "right",
+      "selected": "tie",
+      "result": "tie"
+    },
+    {
+      "scene": "动物",
+      "name": "farm1_320_20250228976_16d40c1ee1_b.jpg",
+      "optimized": "left",
+      "selected": "right",
+      "result": "original"
+    },
+    {
+      "scene": "人像",
+      "name": "farm1_320_20144806989_b929d4acce_b.jpg",
+      "optimized": "right",
+      "selected": "tie",
+      "result": "tie"
+    },
+    {
+      "scene": "人像",
+      "name": "farm1_333_20191356721_ea0909aca6_b.jpg",
+      "optimized": "left",
+      "selected": "right",
+      "result": "original"
+    },
+    {
+      "scene": "风光",
+      "name": "farm1_561_19920327009_5bbbf6f866_b.jpg",
+      "optimized": "left",
+      "selected": "tie",
+      "result": "tie"
+    },
+    {
+      "scene": "风光",
+      "name": "farm1_396_20303005066_9cb8a5173c_b.jpg",
+      "optimized": "left",
+      "selected": "left",
+      "result": "optimized"
+    },
+    {
+      "scene": "美食",
+      "name": "farm1_359_20236827906_1fefbe4332_b.jpg",
+      "optimized": "right",
+      "selected": "tie",
+      "result": "tie"
+    },
+    {
+      "scene": "美食",
+      "name": "farm1_336_19970217040_592a1fb623_b.jpg",
+      "optimized": "right",
+      "selected": "right",
+      "result": "optimized"
+    },
+    {
+      "scene": "夜景",
+      "name": "farm1_556_19965628620_7f2e5724c9_b.jpg",
+      "optimized": "right",
+      "selected": "tie",
+      "result": "tie"
+    },
+    {
+      "scene": "夜景",
+      "name": "farm1_367_19981531329_976955dd61_b.jpg",
+      "optimized": "right",
+      "selected": "tie",
+      "result": "tie"
+    }
+  ]
+}

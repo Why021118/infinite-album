@@ -1,0 +1,78 @@
+{
+  "reviewer": "AI visual QA of reduced app snapshots. No human votes.",
+  "legend": [
+    "no style",
+    "natural",
+    "street",
+    "cool"
+  ],
+  "positions": "ABCD",
+  "rows": [
+    {
+      "group": "街景",
+      "file": "farm4_3681_20110723245_eb33e4a2e5_b.jpg",
+      "order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "observation": "D 组天空更蓝，建筑和薄雾的分界更明显。"
+    },
+    {
+      "group": "动物",
+      "file": "farm1_280_20116868825_693346d320_b.jpg",
+      "order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "observation": "C 组水面更冷，红色主体仍清楚。"
+    },
+    {
+      "group": "人像",
+      "file": "farm1_320_20144806989_b929d4acce_b.jpg",
+      "order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "observation": "A 组背景偏冷，脸部保留暖色。头巾高光原本已很亮。"
+    },
+    {
+      "group": "风光",
+      "file": "farm1_561_19920327009_5bbbf6f866_b.jpg",
+      "order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "observation": "C 组青色海水与蓝天的分离最明显。"
+    },
+    {
+      "group": "美食",
+      "file": "farm1_359_20236827906_1fefbe4332_b.jpg",
+      "order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "observation": "米饭与肉的颜色都很浓，缩图难以判断优劣。"
+    },
+    {
+      "group": "夜景",
+      "file": "farm1_431_19568228963_d4c182d8fc_b.jpg",
+      "order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "observation": "月亮表面变化较轻，树影仍是剪影。"
+    }
+  ]
+}

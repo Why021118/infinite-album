@@ -1,0 +1,77 @@
+{
+  "calibration": {
+    "F": {
+      "count": 80,
+      "oldSoft": 62,
+      "newSoft": 78,
+      "oldUnknown": 1,
+      "newUnknown": 1
+    },
+    "M": {
+      "count": 80,
+      "oldSoft": 28,
+      "newSoft": 65,
+      "oldUnknown": 0,
+      "newUnknown": 0
+    },
+    "S": {
+      "count": 80,
+      "oldSoft": 0,
+      "newSoft": 2,
+      "oldUnknown": 0,
+      "newUnknown": 0
+    }
+  },
+  "validation": {
+    "F": {
+      "count": 40,
+      "oldSoft": 32,
+      "newSoft": 39,
+      "oldUnknown": 0,
+      "newUnknown": 0
+    },
+    "M": {
+      "count": 40,
+      "oldSoft": 13,
+      "newSoft": 31,
+      "oldUnknown": 0,
+      "newUnknown": 0
+    },
+    "S": {
+      "count": 40,
+      "oldSoft": 2,
+      "newSoft": 2,
+      "oldUnknown": 0,
+      "newUnknown": 0
+    }
+  },
+  "BID": {
+    "count": 193,
+    "old": 0.48772100849313604,
+    "current": 0.508691776614497,
+    "delta95": [
+      -0.030769744448015224,
+      0.07384709386185162
+    ]
+  },
+  "rubric": {
+    "reports": 555,
+    "scored": 554,
+    "partial": 17,
+    "unscored": 1,
+    "validation": {
+      "F": {
+        "sharpHigher": 40,
+        "tied": 0,
+        "sharpLower": 0,
+        "unknown": 0
+      },
+      "M": {
+        "sharpHigher": 35,
+        "tied": 3,
+        "sharpLower": 2,
+        "unknown": 0
+      }
+    }
+  }
+}

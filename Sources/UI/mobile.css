@@ -1,0 +1,85 @@
+/* Compact, touch-first layout. The photo stays pinned while controls scroll. */
+body:not(.macOS) .lights, body:not(.macOS) [data-act=reveal] { display:none }
+body:not(.macOS) .brand { margin-top: 12px }
+body:not(.macOS):not(.iOS) .areaBtns {grid-template-columns:repeat(2,1fr)}
+body:is(.Android,.iOS) .key { display:none }
+.stage, [data-act=original] { touch-action:none }
+@media (max-width:899px), (max-height:540px) {
+ html,body { overflow:hidden; overscroll-behavior:none; -webkit-text-size-adjust:100% }
+ #app { min-width:0; min-height:0; height:100dvh; flex-direction:column-reverse; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left) }
+ .filmSetting, .lights, aside .brand, aside .navlabel, aside .line, aside .status, aside nav:first-of-type button:not(:first-child), aside nav b, .bottom [data-act=keys], .galleryHead span, .key, .rail .line, .rail div, .rail [data-act=settings], .rail [data-act=keys], header>.mid, .film, .tools:last-of-type, .tools:has(#meta), .tools [data-act=fit].icon, .tools .sep { display:none }
+ aside,.rail.col { display:flex; flex-direction:row; border:0; border-top:1px solid var(--line); padding:3px 4px; gap:0; width:100%; justify-content:space-around; height:58px }
+ aside nav, aside .bottom { display:contents }
+ aside nav button, .bottom button, .rail button {display:flex; flex:1; flex-direction:column; font-size:11px; gap:3px; align-items:center; justify-content:center; padding:3px 0; height:50px; margin:0 }
+ .home { padding:0 15px 24px; min-height:0 }
+ .homeHeader { display:grid; grid-template-columns:1fr auto; height:auto; padding:16px 0; gap:12px }
+ .homeHeader h1 { font-size:22px }
+ .homeHeader .search { grid-row:2; grid-column:1/-1; width:100% }
+ .search input, input:not([type=range]) {font-size:16px}
+ .hero { height:185px; padding:22px; border-radius:15px }
+ .hero h2 { font-size:20px; max-width:85%; margin-top:14px }
+ .hero p {font-size:11px; margin:3px 0 13px; max-width:92%}
+ .hero > :not(img) {flex-shrink:0}
+ .hero h2 {margin:8px 0 0}
+ .hero button { padding:7px 13px;margin-top:3px }
+ .galleryHead {height:64px;gap:7px}
+ .galleryHead h2 {font-size:16px}
+ .gallery:not(.list) {grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px 10px}
+ .card .info b {font-size:13px}
+ .work { width:100%; min-height:0; grid-template-columns:minmax(0,1fr);grid-template-rows:46px minmax(0,35fr) minmax(0,53fr) 58px }
+ .work header {display:flex; justify-content:space-between; padding:0 8px}
+ header .row {gap:3px}
+ header .sep {display:none}
+ .work header .main {padding:6px 10px; margin:0}
+ .work header h2 { font-size:15px }
+ .rail {grid-row:4}
+ .stage {padding:6px 10px}
+ .tools {padding:0 7px; height:35px; gap:2px}
+ .tools button {padding:5px 4px; min-height:34px; gap:3px}
+ .tools .pct { min-width:40px }
+ .inspector {border:0; border-top:1px solid var(--line);min-width:0}
+ .inspector .scroll { padding:13px 16px 19px; overscroll-behavior:contain; scroll-padding-top:8px }
+ .inspector .foot {padding:7px 13px;gap:8px}
+ .inspector .foot button {min-height:39px}
+ .inspector input[type=range] { margin:16px 0 12px; touch-action:pan-y }
+ .stylegrid .pic,.folderCover {height:76px}
+ .stylegrid button,.folderCard {min-height:44px}
+ #toast {max-width:92vw;white-space:normal; bottom:74px}
+ dialog,dialog:has(.lookStudy:not([hidden])),dialog:has(.pairStage) {padding:14px;width:min(95vw,640px); max-width:95vw;max-height:92dvh}
+ dialog section {margin-top:10px}
+ .lookStudy > .split, .lookStudy > .split > .row, .pairFoot {flex-wrap:wrap;gap:6px}
+ .lookStudy > .split > .row {width:100%}
+ .lookStudy select {min-width:0;flex:1;max-width:100%;font-size:13px}
+ .lookStudy #lookCount {max-width:70px;min-width:60px}
+ .lookStudy .row small {width:100%}
+ .lookStudy .pairImages:not(.singleLook), .pairImages {grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+ .lookStudy :is(.tiles5,.tiles6) .lookTile,.lookStudy .tiles5 .lookTile:nth-child(4){grid-column:auto}
+ .lookStudy .tiles5 .lookTile:last-child {grid-column:1/-1;width:calc(50% - 4px);justify-self:center}
+ .lookStudy .pairImages:not(.singleLook) canvas {height:min(17dvh,36vw)}
+ .lookStudy .pairImages.singleLook canvas {height:51dvh}
+ .lookStudy .pairImages .lookZoom {right:3px;top:3px}
+ .lookStudy .pairImages b {font-size:11px;left:3px;top:3px;padding:3px 5px}
+ .lookStudy .pick:disabled b {bottom:2px;top:auto}
+ .lookStudy #lookAnswer {justify-content:center}
+ .lookStudy #lookAnswer small {font-size:11px}
+ .pairFoot .second { min-width:0 }
+ .pairImages canvas {height:32dvh}
+ .pairFoot select { max-width:85vw }
+}
+@media (min-width:600px) and (max-width:899px) {
+ .gallery:not(.list) {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .folderGrid,.lookShelf .stylegrid {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:560px) and (max-height:540px) {
+ .work {grid-template-columns:minmax(0,1fr) minmax(300px,43%);grid-template-rows:42px minmax(0,1fr) 53px}
+ .work .rail {grid-row:3;grid-column:1}
+ .work .inspector {grid-row:2/4;grid-column:2}
+ .folderGrid,.lookShelf .stylegrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lookStudy .pairImages:not(.singleLook) {grid-template-columns:repeat(3,1fr)}
+ .lookStudy .tiles5 .lookTile:last-child {grid-column:auto;width:100%}
+ .lookStudy .pairImages:not(.singleLook) canvas {height:27dvh}
+}
+@media (max-width:365px) {
+ .tools [data-act=pixelView],header .liked,header [data-act^=like] {display:none}
+ .work header .main {font-size:12px}
+}

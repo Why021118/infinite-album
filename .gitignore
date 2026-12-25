@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+Release/
+*.xcuserstate
+*.p12
+*.p12.pass
+*.keystore
+*.jks
+*.mobileprovision
+*.pem
+*.sqlite*
+.env
+.env.*
+__pycache__/
+xcuserdata/
